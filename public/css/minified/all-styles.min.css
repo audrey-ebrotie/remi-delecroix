@@ -5460,11 +5460,11 @@ section {
 
 .swiper-pagination-bullet {
     position: relative;
-    width: 22px;
-    height: 22px;
+    width: 25px;
+    height: 25px;
     background: #ffffff;
     opacity: 1;
-    border: 1px solid black;
+    border: 2px solid black;
     transform: scale(0.5);
     -webkit-transition: all 0.5s ease;
     -moz-transition: all 0.5s ease;
@@ -7196,3 +7196,9 @@ a.btn.btn-info {
     width: auto;
     top: 2px !important;
 }
+
+.swiper-button-prev,
+.swiper-button-next {
+    display: none !important;
+}
+
